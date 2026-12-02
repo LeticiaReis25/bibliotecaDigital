@@ -69,7 +69,7 @@ export default function BookCard({
         <div className="flex flex-col gap-2">
           <Button
             disabled={!available || emprestado}
-            onClick={onBorrow}
+           onClick={() => onBorrow(book)}
           >
             {emprestado ? 'Emprestado' : 'Emprestar'}
           </Button>
