@@ -22,7 +22,7 @@ export default function ReservationForm() {
       dotIndex <= atIndex + 1 ||
       dotIndex === trimmedEmail.length - 1
     ) {
-      setError('Digite um e-mail válido para continuar.')
+     setError('Digite seu e-mail para continuar.')
       setSuccess(false)
       return
     }
