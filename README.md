@@ -135,6 +135,10 @@ Adicionar abaixo a lista dos commits realizados durante o desenvolvimento do pro
 
 - feat: integrar componentes da biblioteca
 - feat: configurar projeto e criar catálogo de livros
+- feat: atualizar cards de livros
+- feat: aprimorar formulario de reservas
+- docs: adicionar imagens e atualizar o README
+- docs: finalizar documentaçao do projeto
 - Initial commit
 
 Projeto desenvolvido para fins acadêmicos.
